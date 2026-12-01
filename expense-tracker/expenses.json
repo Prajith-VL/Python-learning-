@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "item": "tea",
+        "category": "food",
+        "amount": 233.0,
+        "date": "23-3-2026"
+    },
+    {
+        "id": 2,
+        "item": "bike",
+        "category": "travel",
+        "amount": 345666.0,
+        "date": "23-3-3-2026"
+    },
+    {
+        "id": 3,
+        "item": "dress",
+        "category": "cloths",
+        "amount": 4567.0,
+        "date": "46r85"
+    }
+]
