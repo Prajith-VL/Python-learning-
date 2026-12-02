@@ -19,5 +19,12 @@
         "category": "cloths",
         "amount": 4567.0,
         "date": "46r85"
+    },
+    {
+        "id": 4,
+        "item": "cofeee",
+        "category": "food",
+        "amount": 120.0,
+        "date": "12/12/2026"
     }
 ]
